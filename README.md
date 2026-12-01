@@ -1,7 +1,7 @@
-# Practika · páginas legales
+# Commitalk · páginas legales
 
-Política de privacidad y términos de uso de la app Practika, publicados con GitHub Pages en
-https://laura-m-stack.github.io/practika-legal/
+Política de privacidad y términos de uso de la app Commitalk, publicados con GitHub Pages en
+https://laura-m-stack.github.io/commitalk-legal/
 
 - `privacidad.html`: política de privacidad (la URL que va en Google Play Console y en la app).
 - `terminos.html`: términos de uso y condiciones de la suscripción.
